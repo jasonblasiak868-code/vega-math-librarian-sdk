@@ -1,0 +1,36 @@
+VEGA PERSONAL USE LICENSE
+
+Copyright (c) 2026 Jason Blasiak. All rights reserved. Patent pending.
+U.S. provisional patent applications filed 2026.
+
+GRANT
+You are granted a non-exclusive, non-transferable, revocable license to install
+and use this software on one personal device solely for your own personal,
+non-commercial purposes.
+
+THRESHOLD
+The first 15,000 individuals to install any repository in the VEGA family are
+covered under this license at no cost. After that threshold is reached, all
+new installations require a paid license from the copyright holder.
+
+RESTRICTIONS
+You may not, without prior written permission from the copyright holder:
+  (a) copy, reproduce, or distribute this software or any portion of it;
+  (b) fork, clone, or mirror this repository;
+  (c) sell, sublicense, rent, or otherwise transfer any rights in this software;
+  (d) use this software in any commercial product, service, or deployment;
+  (e) use this software in any institutional, organizational, or business context
+      regardless of the organization's size, revenue, or profit status;
+  (f) train any machine learning model on this software or its outputs without
+      a separate written license;
+  (g) reverse-engineer, decompile, or derive the implementation of any component
+      described but not published in this repository.
+
+DISCLAIMER
+THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. THE COPYRIGHT
+HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR LIABILITY ARISING FROM
+USE OF THIS SOFTWARE.
+
+COMMERCIAL LICENSING
+For commercial use, institutional use, or access to the Cognitive Core:
+jasonblasiak.ai.mail@gmail.com
